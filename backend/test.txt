@@ -1,0 +1,3 @@
+This is a test medical document.
+The patient reports mild headache and fever.
+No diagnosis is provided.
